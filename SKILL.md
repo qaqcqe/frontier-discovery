@@ -1,6 +1,7 @@
 ---
 name: frontier-discovery
 description: Deeply investigate blocked product capabilities, existing overlooked technical solutions, workarounds, source/data provenance, public datasets, tools, prior art, cross-platform precedents, and unknown unknowns. Use for research before building, technical scouting, follow-up discovery, investigating how a named project works or obtains data, and monitoring capability changes. Trace claims to implementation, upstream artifacts and constraints; challenge blind spots and retain persistent IDs. Produce grounded findings and open blockers, not invented solutions.
+license: MIT
 ---
 # Frontier Discovery — V4.2
 

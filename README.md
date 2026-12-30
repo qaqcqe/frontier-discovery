@@ -56,3 +56,7 @@ Use a new output file and keep actual run/registry files in a private authorized
 ## Security
 
 The Python helpers process local JSON and do not contact the network, fetch remote code, or install dependencies. The skill instructs agents to use authorized research sources, preselect individual relevant third-party artifacts from bounded metadata, treat the selected content as untrusted evidence, and avoid storing secrets or bypassing access controls. See [SECURITY.md](SECURITY.md) for the scope and limitations of the pre-publication review.
+
+## License
+
+[MIT](LICENSE) — copyright (c) 2026 qaqcqe.

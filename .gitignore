@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+frontier-discovery-run-*.json
+frontier-discovery-registry-*.json
+RUN.json
+REGISTRY.json
+*-REGISTRY.json
+.frontier-*
+research/
+private/

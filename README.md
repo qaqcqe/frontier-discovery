@@ -35,7 +35,7 @@ Compatible with agents that support the Agent Skills `SKILL.md` format. Research
 4. Preserve findings, evidence, unresolved questions, and stable identities in a reusable registry.
 5. Validate the run structure and distinguish genuine changes from paraphrases or enrichment.
 
-Modes: **deep** (default), **standard** (explicit quick scan), and **monitor** (recurring technology discovery). A valid partial run is not a resolved blocker.
+Modes: **deep** (default), **standard** (explicit quick scan), and **monitor** (recurring technology discovery using approved sources). A valid partial run is not a resolved blocker.
 
 Example prompt:
 
